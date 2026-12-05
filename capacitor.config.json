@@ -1,0 +1,9 @@
+{
+  "appId": "com.domedit.panel",
+  "appName": "DomEditPanel",
+  "webDir": "www",
+  "server": { "cleartext": true, "androidScheme": "https" },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
